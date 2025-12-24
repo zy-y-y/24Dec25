@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Happy 1 Year and 1 Month My Beloved DuDu 💙</title>
+
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: linear-gradient(to bottom right, #e0f2ff, #f0f9ff);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Poppins', Arial, sans-serif;
+      overflow: hidden;
+    }
+
+    /* Animations */
+    @keyframes bounce {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-15px); }
+    }
+
+    @keyframes pulse {
+      0% { opacity: 1; }
+      50% { opacity: 0.6; }
+      100% { opacity: 1; }
+    }
+
+    .bounce {
+      animation: bounce 3s infinite;
+    }
+
+    .pulse {
+      animation: pulse 2s infinite;
+    }
+
+    .decor {
+      position: absolute;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.95);
+      border-radius: 24px;
+      padding: 48px;
+      max-width: 700px;
+      width: 100%;
+      text-align: center;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+      border: 4px solid #93c5fd;
+      z-index: 10;
+    }
+
+    .box {
+      background: linear-gradient(to bottom right, #eff6ff, #ecfeff);
+      border-radius: 20px;
+      padding: 32px;
+      border: 2px solid #bfdbfe;
+      margin: 24px 0;
+    }
+
+    button {
+      margin-top: 32px;
+      padding: 16px 48px;
+      font-size: 18px;
+      color: white;
+      background: linear-gradient(to right, #3b82f6, #06b6d4);
+      border: none;
+      border-radius: 999px;
+      cursor: pointer;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+      transition: transform 0.2s;
+    }
+
+    button:hover {
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Pandas -->
+  <div class="decor bounce" style="top: 40px; left: 40px; font-size: 80px;">🐼</div>
+  <div class="decor bounce" style="bottom: 40px; right: 40px; font-size: 80px; animation-duration: 4s;">🐼</div>
+  <div class="decor bounce" style="top: 25%; right: 80px; font-size: 60px; animation-duration: 3.5s;">🐼</div>
+  <div class="decor bounce" style="bottom: 33%; left: 80px; font-size: 60px; animation-duration: 4.5s;">🐼</div>
+
+  <!-- Trees & Star -->
+  <div class="decor bounce" style="top: 25%; left: 25%; font-size: 70px;">🎄</div>
+  <div class="decor bounce" style="bottom: 33%; right: 25%; font-size: 70px; animation-duration: 2.5s;">🎄</div>
+  <div class="decor pulse" style="top: 50%; left: 50%; font-size: 50px; opacity: 0.4;">⭐</div>
+
+  <!-- Main Card -->
+  <div class="card">
+    <div class="bounce" style="font-size: 60px;">🎄 🎄 🎄</div>
+
+    <div class="box">
+      <p style="font-size: 32px; color: #2563eb;">
+        An Advanced Merry Xmas too poopy! 🎄
+      </p>
+    </div>
+
+    <div style="font-size: 36px;">
+      <span class="pulse">🎁</span>
+      <span class="pulse" style="animation-delay: 0.3s;">⭐</span>
+      <span class="pulse" style="animation-delay: 0.6s;">🎁</span>
+    </div>
+
+    <div class="box" style="background: #eff6ff;">
+      <div style="font-size: 48px; margin-bottom: 16px;">🎁</div>
+      <p style="font-size: 24px; color: #374151;">
+        I don't have any gifts prepared but this is for you. 💙
+      </p>
+    </div>
+
+    <button onclick="nextPage()">Continue 🎁</button>
+  </div>
+
+  <script>
+    function nextPage() {
+      alert("Next page coming soon 💙");
+    }
+  </script>
+
+</body>
+</html>

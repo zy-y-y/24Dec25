@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Monthsary 💙</title>
+
+<style>
+  * {
+    box-sizing: border-box;
+    font-family: "Georgia", "Times New Roman", serif;
+  }
+
+  body {
+    margin: 0;
+    background: #e8f4ff;
+    overflow: hidden;
+    overflow: auto;
+  }
+
+  .page {
+    display: none;
+    min-height: 100vh;
+    padding: 40px;
+    text-align: center;
+    position: relative;
+  }
+
+  .page.active {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+
+  h1, p {
+    color: #1e3a8a;
+  }
+
+  h1 {
+    font-size: 2.8rem;
+    margin-bottom: 20px;
+  }
+
+  p {
+    font-size: 1.6rem;
+    max-width: 700px;
+  }
+
+  button {
+    margin-top: 30px;
+    padding: 14px 40px;
+    font-size: 1.2rem;
+    border: none;
+    border-radius: 30px;
+    background: #60a5fa;
+    color: white;
+    cursor: pointer;
+    transition: transform 0.2s;
+  }
+
+  button:hover {
+    transform: scale(1.05);
+  }
+
+  /* Panda decorations */
+  .panda {
+    position: absolute;
+    font-size: 4rem;
+    animation: bounce 3s infinite;
+  }
+
+  @keyframes bounce {
+    0%,100% { transform: translateY(0); }
+    50% { transform: translateY(-15px); }
+  }
+
+  /* Heart animation */
+  .heart {
+    font-size: 4rem;
+    animation: pulse 1.5s infinite;
+  }
+
+  @keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+    100% { transform: scale(1); }
+  }
+
+  /* Christmas tree animation */
+  .tree {
+    font-size: 4rem;
+    animation: bounce 2s infinite;
+  }
+
+  /* Password */
+  input {
+    padding: 12px;
+    font-size: 1.2rem;
+    border-radius: 10px;
+    border: 2px solid #93c5fd;
+    text-align: center;
+  }
+
+  .error {
+    color: red;
+    margin-top: 10px;
+  }
+
+  /* Pictures grid */
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-top: 30px;
+  }
+
+  .grid img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 15px;
+    border: 3px solid #93c5fd;
+  }
+</style>
+</head>
+
+<body>
+
+<!-- PAGE 1 -->
+<div class="page active">
+  <div class="panda" style="top:20px; left:20px;">🐼</div>
+  <div class="panda" style="bottom:20px; right:20px;">🐼</div>
+
+  <h1>Happy 1 Year and 1 Month<br>My Beloved Baby Dudu 💙</h1>
+  <div class="heart">💖</div>
+
+  <button onclick="nextPage()">Continue</button>
+</div>
+
+<!-- PAGE 2 -->
+<div class="page">
+  <div class="panda" style="top:30px; right:40px;">🐼</div>
+
+  <h1>An Advanced Merry Xmas too poopy! 🎄</h1>
+  <div class="tree">🎄</div>
+
+  <button onclick="nextPage()">Continue</button>
+</div>
+
+<!-- PAGE 3 -->
+<div class="page">
+  <div class="panda" style="bottom:40px; left:40px;">🐼</div>
+
+  <p>
+    I don't have any gifts prepared but this is for you. 💙
+  </p>
+
+  <button onclick="nextPage()">Continue</button>
+</div>
+
+<!-- PAGE 4 : PASSWORD -->
+<div class="page">
+  <h1>Secret Page 🔐</h1>
+  <p>Hint: Someone very special 🤍</p>
+
+  <input id="password" type="password" placeholder="Enter password">
+  <div class="error" id="error"></div>
+
+  <button onclick="checkPassword()">Unlock 💙</button>
+</div>
+
+<!-- PAGE 5 : PICTURES -->
+<div class="page">
+  <h1>Our Memories 📸</h1>
+
+  <div class="grid">
+
+    <img src="images/pic1.jpg">
+    <img src="images/pic2.jpg">
+    <img src="images/pic3.jpg">
+    <img src="images/pic4.jpg">
+    <img src="images/pic5.jpg">
+    <img src="images/pic6.jpg">
+  </div>
+
+  <button onclick="nextPage()">Continue</button>
+</div>
+
+<!-- PAGE 6 : MESSAGE -->
+<div class="page">
+  <h1>For You 💌</h1>
+
+  <p>
+    Hi baby poopy! Surprise surprise, I made this little webpage for you instead of doing the usual
+    writing cards or gifts giving. I hope you like it hehe! Its our first month after a year of being 
+    together and I know its been a tough ride over the last few months but I am extremely grateful that 
+    we have stuck it through together. I've never really understood the extend of "Thick & Thin"
+    till recently...
+    I just wanna let you know that actually you've been making a really positive impact on me big 
+    or small such as the little habits u have...to making me feel confident enough to not wear
+    makeup outside.
+    I mean some things are hard to change but i promise you that i am trying to change 
+    and i really love you very much, very very much...
+    I need you in my life poopybear
+    I want to live with you forever and ever until you need blue pills to get hard hehe :P 
+    I LOVE YOU SO VERY MUCH MY BELOVED AND PRECIOUS BOYFIE DADA💙
+    
+
+  </p>
+
+  <p style="margin-top:30px;">
+    I Love You Always<br>
+    <strong>Your Princess Mimi 💙</strong>
+  </p>
+</div>
+
+<script>
+
+  let currentPage = 0;
+  const pages = document.querySelectorAll(".page");
+
+  function nextPage() {
+    if (currentPage < pages.length - 1) {
+      pages[currentPage].classList.remove("active");
+      currentPage++;
+      pages[currentPage].classList.add("active");
+    }
+  }
+
+  function checkPassword() {
+    const input = document.getElementById("password").value;
+    const error = document.getElementById("error");
+
+    if (input === "MIMI") {
+      error.textContent = "";
+      nextPage();
+    } else {
+      error.textContent = "Wrong password 💔 Try again!";
+    }
+  }
+</script>
+
+
+</body>
+</html>
